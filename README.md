@@ -10,5 +10,10 @@ this project is about only added unique entity by avoiding adding duplicated dat
 ## fasle postion
 <img width="1600" height="900" alt="false-positioning" src="https://github.com/user-attachments/assets/c78d280b-8d29-453f-985a-1dfb21571ada" />
 
+## verify Added data is unique:
+<img width="1600" height="900" alt="verify-data-is-unique" src="https://github.com/user-attachments/assets/ebbc9029-0220-48c7-bf9d-82856b71e82a" />
+
+
+
 
 
